@@ -1,0 +1,6 @@
+{
+  "name": "OncoScope AI — Multi-Cancer Research Platform",
+  "description": "Lightweight Multi-Cancer AI Detection & Research Platform supporting 20 cancer categories, Scikit-learn supervised/unsupervised ML, Q-learning simulation, explainable AI, and SQLite persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
