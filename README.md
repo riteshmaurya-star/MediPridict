@@ -1,7 +1,5 @@
 # Multi-Cancer AI Detection & Research Platform (MediPredict)
 
-An academic B.Tech CSE (Artificial Intelligence & Machine Learning) research platform engineered for CPU-only execution on **Windows 11 (ASUS VivoBook S16, Intel Core Ultra 5 225H, 16 GB DDR5 RAM)** without requiring NVIDIA GPUs, TensorFlow/PyTorch, Docker, or paid cloud services.
-
 ## Medical Safety Disclaimer
 
 > This application is an educational and research prototype. It is not a clinically validated diagnostic system. Its predictions must not be used to diagnose cancer or make treatment decisions. Consult qualified healthcare professionals for medical evaluation.
